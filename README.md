@@ -1,2 +1,4 @@
 # PairWork
 hello
+おはようございます。
+goodmooning
